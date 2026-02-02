@@ -1,0 +1,5 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_label_design_user,access_label_design_user,model_label_design,base.group_user,1,1,1,1
+single_label_design,single_label_design,model_single_label_design,base.group_no_one,1,1,1,1
+access_label_design_preview_wizard,access_label_design_preview_wizard,model_label_design_preview_wizard,base.group_user,1,1,1,1
+

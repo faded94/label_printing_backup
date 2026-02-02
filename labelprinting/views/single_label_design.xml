@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record id="view_single_label_design_form" model="ir.ui.view">
+        <field name="name">single.label.design.form</field>
+        <field name="model">single.label.design</field>
+        <field name="arch" type="xml">
+            <form string="Single Label Design">
+                <sheet>
+
+                    <group string="General">
+                        <field name="sequence"/>
+                        <field name="name"/>
+                    </group>
+
+                    <group string="Product" col="6">
+                        <field name="product_x"/>
+                        <field name="product_y"/>
+                        <field name="product_font"/>
+                        <field name="product_rotation"/>
+                        <field name="product_x_scale"/>
+                        <field name="product_y_scale"/>
+                    </group>
+
+                    <group string="Barcode" col="6">
+                        <field name="barcode_x"/>
+                        <field name="barcode_y"/>
+                        <field name="barcode_height"/>
+                        <field name="barcode_rotation"/>
+                        <field name="barcode_narrow"/>
+                        <field name="barcode_wide"/>
+                    </group>
+
+                    <group string="Price" col="6">
+                        <field name="price_x"/>
+                        <field name="price_y"/>
+                        <field name="price_font"/>
+                        <field name="price_rotation"/>
+                        <field name="price_x_scale"/>
+                        <field name="price_y_scale"/>
+                    </group>
+
+                    <group string="Bitmap" col="4">
+                        <field name="bitmap_x"/>
+                        <field name="bitmap_y"/>
+                        <field name="binary_image"/>
+                    </group>
+
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+</odoo>

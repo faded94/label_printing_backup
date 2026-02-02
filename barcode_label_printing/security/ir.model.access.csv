@@ -1,0 +1,4 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+kplus_printnode_account,kplus_printnode_account,barcode_label_printing.model_kplus_printnode_account,base.group_user,1,1,1,1
+access_product_count_user,product.count.user,barcode_label_printing.model_kplus_product_count,base.group_user,1,1,1,1
+kplus_printnode_printer,kplus_printnode_printer,barcode_label_printing.model_kplus_printnode_printer,base.group_user,1,1,1,1

@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<odoo>
+
+    <record id="view_label_design_list" model="ir.ui.view">
+        <field name="name">label.design.list</field>
+        <field name="model">label.design</field>
+        <field name="arch" type="xml">
+            <list string="Label Design">
+                <field name="name"/>
+                <field name="label_rows"/>
+                <field name="size_x"/>
+                <field name="size_y"/>
+                <field name="direction"/>
+                <field name="reference_x"/>
+                <field name="reference_y"/>
+                <field name="gap"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_label_design_form" model="ir.ui.view">
+        <field name="name">label.design.form</field>
+        <field name="model">label.design</field>
+        <field name="arch" type="xml">
+            <form string="Label Design">
+                <header>
+                    <button name="action_generate_preview" type="object" string="Preview" class="btn-primary"/>
+                </header>
+                <sheet>
+                    
+                    <group string="Label dimensions" >
+                        <group >
+                            <field name="name"/>
+                            <field name="label_rows" />
+                       
+                            <field name="size_x" />
+                            <field name="size_y" />
+                        </group>
+                        
+                        <group >
+                            <field name="direction" />
+                        
+                            <field name="reference_x" />
+                            <field name="reference_y" />
+                            <field name="gap" />
+                            
+                        </group>
+
+                    </group>
+
+                    <notebook>
+                        <page name="labels" string="Single Labels">
+                            <field name="single_label_design_ids">
+                                <list editable="bottom">
+                                    <field name="sequence"/>
+                                    <field name="name"/>
+                                    <button name="action_open_single_label_design" type="object" string="Design"/>
+                                </list>
+                            </field>
+                            
+
+                        </page>
+                    </notebook>
+                </sheet>
+
+            </form>
+        </field>
+    </record>
+
+    <record id="view_label_design_preview_wizard_form" model="ir.ui.view">
+    <field name="name">label.design.preview.wizard.form</field>
+    <field name="model">label.design.preview.wizard</field>
+    <field name="arch" type="xml">
+        <form string="Label Preview" version="7.0">
+            <sheet>
+                <group>
+                    <field name="preview_image" widget="image" options="{'size': [400, 200]}"/>
+                </group>
+            </sheet>
+        </form>
+    </field>
+    </record>
+
+    <record id="action_label_design" model="ir.actions.act_window">
+        <field name="name">Label Designs</field>
+        <field name="res_model">label.design</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <menuitem id="menu_label_printing_root"
+        name="Label Printing"
+        sequence="10"/>
+
+    <menuitem id="menu_label_designs"
+        name="Label Designs"
+        parent="menu_label_printing_root"
+        action="action_label_design"
+        sequence="10"/>
+</odoo>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo noupdate="1">
+
+    <record id="label_design_default" model="label.design">
+        <field name="name">Default</field>
+
+        <!-- LABEL SETTINGS -->
+        <field name="label_rows">3</field>
+
+        <field name="size_x">100</field>
+        <field name="size_y">30</field>
+
+        <field name="gap">1</field>
+        <field name="direction">0</field>
+
+        <field name="reference_x">0</field>
+        <field name="reference_y">0</field>
+
+    </record>
+
+</odoo>

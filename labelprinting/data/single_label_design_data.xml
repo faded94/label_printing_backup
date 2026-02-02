@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo noupdate="1">
+
+    <!-- ===================== -->
+    <!-- STICKER 1 -->
+    <!-- ===================== -->
+    <record id="single_label_default_1" model="single.label.design">
+        <field name="label_design_id" ref="label_design_default"/>
+        <field name="sequence">1</field>
+        <field name="name">Sticker 1</field>
+
+        <!-- LOGO -->
+        <field name="binary_image" type="base64"
+               file="labelprinting/static/src/img/helanka_sach.bmp"/>
+
+        <!-- PRODUCT -->
+        <field name="product_x">20</field>
+        <field name="product_y">75</field>
+        <field name="product_font">0</field>
+        <field name="product_rotation">0</field>
+        <field name="product_x_scale">1</field>
+        <field name="product_y_scale">1</field>
+
+        <!-- BARCODE -->
+        <field name="barcode_x">20</field>
+        <field name="barcode_y">105</field>
+        <field name="barcode_height">128</field>
+        <field name="barcode_rotation">60</field>
+        <field name="barcode_narrow">1</field>
+        <field name="barcode_wide">0</field>
+
+        <!-- PRICE -->
+        <field name="price_x">35</field>
+        <field name="price_y">195</field>
+        <field name="price_font">2</field>
+        <field name="price_rotation">0</field>
+        <field name="price_x_scale">1</field>
+        <field name="price_y_scale">1</field>
+
+        <!-- LOGO POSITION -->
+        <field name="bitmap_x">190</field>
+        <field name="bitmap_y">90</field>
+    </record>
+
+
+    <!-- ===================== -->
+    <!-- STICKER 2 -->
+    <!-- ===================== -->
+    <record id="single_label_default_2" model="single.label.design">
+        <field name="label_design_id" ref="label_design_default"/>
+        <field name="sequence">2</field>
+        <field name="name">Sticker 2</field>
+
+        <field name="binary_image" type="base64"
+               file="labelprinting/static/src/img/helanka_sach.bmp"/>
+
+        <field name="product_x">300</field>
+        <field name="product_y">75</field>
+        <field name="product_font">0</field>
+        <field name="product_rotation">0</field>
+        <field name="product_x_scale">1</field>
+        <field name="product_y_scale">1</field>
+
+        <field name="barcode_x">300</field>
+        <field name="barcode_y">105</field>
+        <field name="barcode_height">128</field>
+        <field name="barcode_rotation">60</field>
+        <field name="barcode_narrow">1</field>
+        <field name="barcode_wide">0</field>
+
+        <field name="price_x">315</field>
+        <field name="price_y">195</field>
+        <field name="price_font">2</field>
+        <field name="price_rotation">0</field>
+        <field name="price_x_scale">1</field>
+        <field name="price_y_scale">1</field>
+        
+        <field name="bitmap_x">470</field>
+        <field name="bitmap_y">90</field>
+    </record>
+
+
+    <!-- ===================== -->
+    <!-- STICKER 3 -->
+    <!-- ===================== -->
+    <record id="single_label_default_3" model="single.label.design">
+        <field name="label_design_id" ref="label_design_default"/>
+        <field name="sequence">3</field>
+        <field name="name">Sticker 3</field>
+
+        <field name="binary_image" type="base64"
+               file="labelprinting/static/src/img/helanka_sach.bmp"/>
+
+        <field name="product_x">585</field>
+        <field name="product_y">75</field>
+        <field name="product_font">0</field>
+        <field name="product_rotation">0</field>
+        <field name="product_x_scale">1</field>
+        <field name="product_y_scale">1</field>
+
+        <field name="barcode_x">585</field>
+        <field name="barcode_y">105</field>
+        <field name="barcode_height">128</field>
+        <field name="barcode_rotation">60</field>
+        <field name="barcode_narrow">1</field>
+        <field name="barcode_wide">0</field>
+
+        <field name="price_x">600</field>
+        <field name="price_y">195</field>
+        <field name="price_font">2</field>
+        <field name="price_rotation">0</field>
+        <field name="price_x_scale">1</field>
+        <field name="price_y_scale">1</field>
+
+        <field name="bitmap_x">755</field>
+        <field name="bitmap_y">90</field>
+    </record>
+
+</odoo>
